@@ -1,0 +1,96 @@
+body {
+    background-color: #f7f7f7; /* Lighter background color */
+    color: #2c3e50; /* Darker text for better contrast */
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Lighter shadow for a softer effect */
+    background-color: #ffffff; /* Light container background */
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50; /* Darker heading color */
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50; /* Matching subtitle color */
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.food-item {
+    display: inline-block;
+    width: 250px;
+    margin: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.food-item:hover {
+    transform: scale(1.05);
+}
+
+.food-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.food-text {
+    font-size: 18px;
+    color: #2c3e50; /* Darker food text */
+    margin-top: 10px;
+}
+
+.food-price {
+    font-weight: bold;
+    color: #e74c3c; /* Highlight price */
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+label {
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #7f8c8d;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #f1c40f;
+    color: #2c3e50;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d4ac0d;
+}
+
+a {
+    text-decoration: none;
+}
+
+a button {
+    width: 100%;
+    margin-top: 15px;
+}
